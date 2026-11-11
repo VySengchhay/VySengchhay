@@ -26,7 +26,7 @@ data class Developer(
 ## 🛠️ Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=kotlin,java,cs,js,html,css,tailwind,nodejs,express,spring,postgres,mongodb,docker,git,github,androidstudio,postman,vscode&perline=9&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=kotlin,cs,js,html,css,tailwind,nodejs,express,postgres,mongodb,docker,git,github,androidstudio,postman,vscode&perline=9&theme=dark" />
 </p>
 
 <p>
