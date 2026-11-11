@@ -16,7 +16,6 @@
 ```kotlin
 data class Developer(
     val name: String = "Vy Sengchhay",
-    val role: String = "Mobile App Developer",
     val location: String = "Phnom Penh, Cambodia 🇰🇭",
 )
 ```
