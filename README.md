@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3178C6,50:C147E9,100:00DC82&height=180&section=header&text=Vy%20Sengchhay&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=full-stack%20web%20dev%20%E2%9C%A6%20shipping%20vibes&descSize=18&descAlignY=58&animation=fadeIn" alt="header" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3178C6,50:C147E9,100:00DC82&height=180&section=header&text=Vy%20Sengchhay&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=full-stack%20web%20%2B%20devops%20%E2%9C%A6%20build%20it.%20ship%20it.&descSize=18&descAlignY=58&animation=fadeIn" alt="header" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=C147E9&center=true&vCenter=true&width=600&lines=hey+bestie+%F0%9F%91%8B+i'm+Sengchhay;full-stack+web+dev+%F0%9F%8C%90%E2%9A%A1;typescript+is+my+love+language+%F0%9F%92%99;frontend+%2B+backend+%3D+main+character+energy+%E2%9C%A8;it+works+on+my+machine+(and+in+docker)+%F0%9F%90%B3" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=C147E9&center=true&vCenter=true&width=600&lines=hey+bestie+%F0%9F%91%8B+i'm+Sengchhay;full-stack+web+dev+%2B+devops+%F0%9F%8C%90%E2%9A%99%EF%B8%8F;i+build+it+%E2%9C%A8+then+i+ship+it+%F0%9F%9A%80;pipeline+green+%3D+serotonin+%F0%9F%9F%A2;it+works+on+my+machine+(and+in+docker)+%F0%9F%90%B3" alt="typing" />
 </p>
 
 <p align="center">
@@ -19,17 +19,25 @@
 ```ts
 const sengchhay = {
   basedIn: "Phnom Penh, Cambodia 🇰🇭",
-  mainCharacter: ["Full-stack web", "TypeScript", "NestJS", "Nuxt"],
-  sideQuests: ["DevOps", "Android (retired main 📱)"],
-  currentVibe: "turning coffee ☕ into web apps",
+  mainCharacter: ["Full-stack web", "DevOps"],
+  stack: ["TypeScript", "NestJS", "Nuxt", "PostgreSQL"],
+  shipsWith: ["Linux", "Docker", "Nginx", "Jenkins", "GitHub Actions"],
+  sideQuests: ["Android (retired main 📱)"],
+  currentVibe: "turning coffee ☕ into deployed web apps",
   funFact: "my code compiles first try (sometimes) 💅",
 } as const;
 ```
 
-- 🌐 **full-stack era:** web apps end to end — Nuxt + Vue on the front, NestJS on the back
+- 🌐 **full-stack era:** web apps end to end with Nuxt + Vue on the front and NestJS on the back
 - 🧠 **backend arc:** REST APIs with NestJS, Prisma, PostgreSQL & Redis
-- 🎨 **frontend glow-up:** Vue, Nuxt, Tailwind CSS & Pinia
-- 🐧 **devops grindset:** Linux, Docker, Nginx, Jenkins & GitHub Actions
+- 🐧 **devops grindset:** Linux servers, Docker Compose, Nginx reverse proxies, Jenkins & GitHub Actions CI/CD, Nexus
+- ☁️ **ship it szn:** deploying to Google Cloud VMs behind HTTPS load balancers
+
+<p align="center"><b>my workflow, but make it a pipeline 👇</b></p>
+
+<p align="center">
+  <code>💻 code</code> → <code>🔀 git push</code> → <code>🧪 CI (Jenkins / GitHub Actions)</code> → <code>🐳 docker build</code> → <code>📦 registry</code> → <code>🌐 nginx</code> → <code>☁️ live on the cloud</code> ✅
+</p>
 
 ---
 
@@ -61,9 +69,18 @@ const sengchhay = {
   <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
 </p>
 
-<p align="center"><b>🚀 devops & tools</b></p>
+<p align="center"><b>🚀 devops & cloud</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,docker,nginx,jenkins,githubactions,gcp,git,postman,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=linux,bash,docker,nginx,jenkins,githubactions,gcp&theme=dark" />
+  <br/>
+  <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nexus-1B1C30?style=for-the-badge&logo=sonatype&logoColor=white" />
+  <img src="https://img.shields.io/badge/GHCR-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
+
+<p align="center"><b>🛠️ tools</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark" />
 </p>
 
 <p align="center"><b>📱 side quest: mobile</b></p>
@@ -78,7 +95,8 @@ const sengchhay = {
 
 | | project | the tea ☕ | built with |
 |:-:|:--|:--|:--|
-| 🛍️ | [**Clothing Shop System**](https://github.com/VySengchhay/clothing-shop-management-system) | online store + admin/POS, Google & Telegram login, Bakong KHQR payments | NestJS · Prisma · PostgreSQL · Redis · Nuxt 4 · Docker |
+| 🛍️ | [**Clothing Shop System**](https://github.com/VySengchhay/clothing-shop-management-system) | online store + admin/POS, Google & Telegram login, Bakong KHQR payments, CI + deployed on Google Cloud | NestJS · Prisma · PostgreSQL · Redis · Nuxt 4 · Docker · GCP |
+| ⚙️ | [**DevOps Lab**](https://github.com/VySengchhay/devops) | hands-on labs: Docker Compose, Jenkins pipelines, Nexus repo & Nginx web server | Docker · Jenkins · Nexus · Nginx · Linux |
 | 🛒 | [**NestJS E-commerce**](https://github.com/VySengchhay/nestjs-ecommerce-2026) | e-commerce backend API | NestJS · TypeScript |
 | 📱 | [**Todo Full-Stack**](https://github.com/VySengchhay/todo-fullstack) | android app + API with JWT refresh rotation & OTP password reset | Jetpack Compose · Kotlin · PostgreSQL |
 
