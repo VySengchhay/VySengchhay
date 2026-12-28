@@ -21,7 +21,7 @@ const sengchhay = {
   basedIn: "Phnom Penh, Cambodia 🇰🇭",
   mainCharacter: ["Full-stack web", "DevOps"],
   stack: ["TypeScript", "NestJS", "Nuxt", "PostgreSQL"],
-  shipsWith: ["Linux", "Docker", "Nginx", "Jenkins", "GitHub Actions"],
+  shipsWith: ["Linux", "Docker", "Nginx", "Jenkins", "GitHub Actions", "Portainer"],
   sideQuests: ["Android (retired main 📱)"],
   currentVibe: "turning coffee ☕ into deployed web apps",
   funFact: "my code compiles first try (sometimes) 💅",
@@ -30,7 +30,9 @@ const sengchhay = {
 
 - 🌐 **full-stack era:** web apps end to end with Nuxt + Vue on the front and NestJS on the back
 - 🧠 **backend arc:** REST APIs with NestJS, Prisma, PostgreSQL & Redis
-- 🐧 **devops grindset:** Linux servers, Docker Compose, Nginx reverse proxies, Jenkins & GitHub Actions CI/CD, Nexus
+- 🐧 **devops grindset:** Linux servers, Docker Compose, Nginx reverse proxies, Jenkins & GitHub Actions CI/CD
+- 📦 **artifacts & containers:** Nexus Repository for artifacts, Portainer for managing containers
+- 🛠️ **server babysitting:** systemd services, crontab jobs & logrotate so the logs don't eat the disk 💀
 - ☁️ **ship it szn:** deploying to Google Cloud VMs behind HTTPS load balancers
 
 <p align="center"><b>my workflow, but make it a pipeline 👇</b></p>
@@ -74,8 +76,13 @@ const sengchhay = {
   <img src="https://skillicons.dev/icons?i=linux,bash,docker,nginx,jenkins,githubactions,gcp&theme=dark" />
   <br/>
   <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nexus-1B1C30?style=for-the-badge&logo=sonatype&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nexus_Repository-1B1C30?style=for-the-badge&logo=sonatype&logoColor=white" />
+  <img src="https://img.shields.io/badge/Portainer-13BEF9?style=for-the-badge&logo=portainer&logoColor=white" />
   <img src="https://img.shields.io/badge/GHCR-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <br/>
+  <img src="https://img.shields.io/badge/systemd-30D475?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Crontab-E95420?style=for-the-badge&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Logrotate-4E4E4E?style=for-the-badge&logo=linux&logoColor=white" />
 </p>
 
 <p align="center"><b>🛠️ tools</b></p>
