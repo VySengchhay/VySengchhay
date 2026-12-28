@@ -1,52 +1,53 @@
+<h1 align="center">Hi, I'm Vy Sengchhay 👋</h1>
+
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3DDC84&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Vy+Sengchhay+%F0%9F%91%8B" alt="Typing SVG" />
-  </a>
+  Android & full-stack developer from Phnom Penh, Cambodia 🇰🇭<br/>
+  I build mobile apps with <b>Kotlin & Jetpack Compose</b> and the APIs behind them with <b>NestJS</b> and <b>Spring Boot</b>.
 </p>
 
 <p align="center">
-  <a href="mailto:sengchhaygg@gmail.com"><img src="https://img.shields.io/badge/Email-sengchhaygg%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Location-Phnom%20Penh%2C%20Cambodia-073042?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <a href="mailto:sengchhaygg@gmail.com"><img src="https://img.shields.io/badge/Email-sengchhaygg%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Location-Phnom%20Penh-073042?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
+  <a href="https://github.com/VySengchhay?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View%20all-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+### 🧑‍💻 About me
 
-```kotlin
-data class Developer(
-    val name: String = "Vy Sengchhay",
-    val location: String = "Phnom Penh, Cambodia 🇰🇭",
-)
-```
+- 📱 Building native Android apps with **Jetpack Compose, MVVM, Clean Architecture and Hilt**
+- 🌐 Building REST APIs and web apps with **NestJS, Prisma, PostgreSQL and Nuxt**
+- 🔐 Interested in auth flows (JWT refresh rotation, OAuth2), payments (Bakong KHQR) and clean code
+- 🐳 Shipping with **Docker**, GitHub Actions and Google Cloud
 
 ---
 
-## 🛠️ Tech Stack
+### 🛠️ Tech stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=kotlin,cs,js,html,css,tailwind,nodejs,express,postgres,mongodb,docker,git,github,androidstudio,postman,vscode&perline=9&theme=dark" />
-</p>
+| | |
+|:--|:--|
+| **Languages** | <img src="https://skillicons.dev/icons?i=kotlin,ts,js,cs,html,css&theme=dark" height="36" /> |
+| **Mobile** | <img src="https://skillicons.dev/icons?i=androidstudio&theme=dark" height="36" /> ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white) ![Hilt](https://img.shields.io/badge/Hilt-FF6F00?style=flat-square&logo=dagger&logoColor=white) ![Retrofit](https://img.shields.io/badge/Retrofit-48B983?style=flat-square&logo=square&logoColor=white) ![Room](https://img.shields.io/badge/Room-3DDC84?style=flat-square&logo=android&logoColor=white) ![Coroutines](https://img.shields.io/badge/Coroutines%20%26%20Flow-7F52FF?style=flat-square&logo=kotlin&logoColor=white) |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nestjs,spring,nodejs,express,prisma&theme=dark" height="36" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=vue,nuxtjs,tailwind&theme=dark" height="36" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis&theme=dark" height="36" /> ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white) |
+| **Tools & DevOps** | <img src="https://skillicons.dev/icons?i=docker,githubactions,gcp,git,postman,vscode&theme=dark" height="36" /> ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black) |
 
-<p>
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
-</p>
+---
 
-**Android & Mobile**
+### 🚀 Featured projects
 
-<p>
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
-  <img src="https://img.shields.io/badge/Material%20Design-757575?style=for-the-badge&logo=materialdesign&logoColor=white" />
-  <img src="https://img.shields.io/badge/Navigation%203-073042?style=for-the-badge&logo=android&logoColor=3DDC84" />
-  <img src="https://img.shields.io/badge/Hilt%20DI-FF6F00?style=for-the-badge&logo=dagger&logoColor=white" />
-  <img src="https://img.shields.io/badge/Retrofit-48B983?style=for-the-badge&logo=square&logoColor=white" />
-  <img src="https://img.shields.io/badge/Coroutines%20%26%20StateFlow-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-</p>
+| Project | Description | Stack |
+|:--|:--|:--|
+| [**Clothing Shop Management System**](https://github.com/VySengchhay/clothing-shop-management-system) | Online store + admin/POS for a clothing shop, with Google & Telegram login and Bakong KHQR payments | NestJS · Prisma · PostgreSQL · Redis · Nuxt 4 · Docker · GCP |
+| [**Todo Full-Stack**](https://github.com/VySengchhay/todo-fullstack) | Android client + REST API with JWT access/refresh token rotation and OTP password reset | Jetpack Compose · Spring Boot · Kotlin · PostgreSQL |
+| [**FinTrack Android**](https://github.com/VySengchhay/FinTrackAndroid) | Personal finance app for tracking income, expenses and budgets | Jetpack Compose · MVVM · Hilt · Room · Retrofit |
+| [**NestJS E-commerce**](https://github.com/VySengchhay/nestjs-ecommerce-2026) | E-commerce backend API built with NestJS | NestJS · TypeScript |
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:073042,100:3DDC84&height=120&section=footer" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VySengchhay&theme=github-compact&hide_border=true&area=true" alt="Contribution graph" width="100%" />
 </p>
+
+<p align="center"><i>Thanks for visiting! Feel free to reach out. 🙌</i></p>
