@@ -97,9 +97,6 @@ const sengchhay = {
       <img src="https://img.shields.io/badge/Ubuntu-161B22?style=for-the-badge&logo=ubuntu&logoColor=E95420" alt="Ubuntu" />
       <img src="https://img.shields.io/badge/Bash-161B22?style=for-the-badge&logo=gnubash&logoColor=4EAA25" alt="Bash" />
       <img src="https://img.shields.io/badge/Nginx-161B22?style=for-the-badge&logo=nginx&logoColor=009639" alt="Nginx" />
-      <img src="https://img.shields.io/badge/systemd-161B22?style=for-the-badge" alt="systemd" />
-      <img src="https://img.shields.io/badge/Crontab-161B22?style=for-the-badge" alt="Crontab" />
-      <img src="https://img.shields.io/badge/Logrotate-161B22?style=for-the-badge" alt="Logrotate" />
     </td>
   </tr>
   <tr>
