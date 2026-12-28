@@ -40,7 +40,6 @@
 |:--|:--|:--|
 | [**Clothing Shop Management System**](https://github.com/VySengchhay/clothing-shop-management-system) | Online store + admin/POS for a clothing shop, with Google & Telegram login and Bakong KHQR payments | NestJS · Prisma · PostgreSQL · Redis · Nuxt 4 · Docker · GCP |
 | [**Todo Full-Stack**](https://github.com/VySengchhay/todo-fullstack) | Android client + REST API with JWT access/refresh token rotation and OTP password reset | Jetpack Compose · Spring Boot · Kotlin · PostgreSQL |
-| [**FinTrack Android**](https://github.com/VySengchhay/FinTrackAndroid) | Personal finance app for tracking income, expenses and budgets | Jetpack Compose · MVVM · Hilt · Room · Retrofit |
 | [**NestJS E-commerce**](https://github.com/VySengchhay/nestjs-ecommerce-2026) | E-commerce backend API built with NestJS | NestJS · TypeScript |
 
 ---
