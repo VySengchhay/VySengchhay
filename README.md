@@ -43,58 +43,96 @@ const sengchhay = {
 
 ---
 
-## 🧰 my toolkit
+## 🎒 my loadout
 
-<p align="center"><b>💬 languages</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,html,css,kotlin,cs&theme=dark" />
-</p>
+<p align="center"><i>equipped & ready to ship ✦ main focus: <b>full-stack web</b> + <b>devops</b></i></p>
 
-<p align="center"><b>🎨 frontend</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vue,nuxtjs,tailwind&theme=dark" />
-  <br/>
-  <img src="https://img.shields.io/badge/Pinia-FFD859?style=for-the-badge&logo=vuedotjs&logoColor=black" />
-  <img src="https://img.shields.io/badge/Nuxt_UI-00DC82?style=for-the-badge&logo=nuxt&logoColor=white" />
-</p>
-
-<p align="center"><b>⚙️ backend</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,prisma&theme=dark" />
-  <br/>
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
-</p>
-
-<p align="center"><b>🗄️ databases</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis&theme=dark" height="48" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-</p>
-
-<p align="center"><b>🚀 devops & cloud</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,bash,docker,nginx,jenkins,githubactions,gcp&theme=dark" />
-  <br/>
-  <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nexus_Repository-1B1C30?style=for-the-badge&logo=sonatype&logoColor=white" />
-  <img src="https://img.shields.io/badge/Portainer-13BEF9?style=for-the-badge&logo=portainer&logoColor=white" />
-  <img src="https://img.shields.io/badge/GHCR-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <br/>
-  <img src="https://img.shields.io/badge/systemd-30D475?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Crontab-E95420?style=for-the-badge&logo=linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Logrotate-4E4E4E?style=for-the-badge&logo=linux&logoColor=white" />
-</p>
-
-<p align="center"><b>🛠️ tools</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark" />
-</p>
-
-<p align="center"><b>📱 side quest: mobile</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
-</p>
+<table align="center">
+  <tr>
+    <td align="right" nowrap><b>🎨 frontend</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Vue-161B22?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue" />
+      <img src="https://img.shields.io/badge/Nuxt-161B22?style=for-the-badge&logo=nuxt&logoColor=00DC82" alt="Nuxt" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-161B22?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/Pinia-161B22?style=for-the-badge&logo=pinia&logoColor=FFD859" alt="Pinia" />
+      <img src="https://img.shields.io/badge/HTML-161B22?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML" />
+      <img src="https://img.shields.io/badge/CSS-161B22?style=for-the-badge&logo=css&logoColor=1572B6" alt="CSS" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right" nowrap><b>⚙️ backend</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/NestJS-161B22?style=for-the-badge&logo=nestjs&logoColor=E0234E" alt="NestJS" />
+      <img src="https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Express-161B22?style=for-the-badge&logo=express&logoColor=FFFFFF" alt="Express" />
+      <img src="https://img.shields.io/badge/Prisma-161B22?style=for-the-badge&logo=prisma&logoColor=FFFFFF" alt="Prisma" />
+      <img src="https://img.shields.io/badge/Swagger-161B22?style=for-the-badge&logo=swagger&logoColor=85EA2D" alt="Swagger" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right" nowrap><b>🗄️ databases</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/Redis-161B22?style=for-the-badge&logo=redis&logoColor=FF4438" alt="Redis" />
+      <img src="https://img.shields.io/badge/MongoDB-161B22?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+      <img src="https://img.shields.io/badge/Oracle-161B22?style=for-the-badge" alt="Oracle" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right" nowrap><b>🐳 containers & CI/CD</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
+      <img src="https://img.shields.io/badge/Docker_Compose-161B22?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker Compose" />
+      <img src="https://img.shields.io/badge/Portainer-161B22?style=for-the-badge&logo=portainer&logoColor=13BEF9" alt="Portainer" />
+      <img src="https://img.shields.io/badge/Jenkins-161B22?style=for-the-badge&logo=jenkins&logoColor=D24939" alt="Jenkins" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-161B22?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+      <img src="https://img.shields.io/badge/Nexus_Repository-161B22?style=for-the-badge&logo=sonatype&logoColor=FFFFFF" alt="Nexus Repository" />
+      <img src="https://img.shields.io/badge/GHCR-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GHCR" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right" nowrap><b>🐧 linux & servers</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
+      <img src="https://img.shields.io/badge/Ubuntu-161B22?style=for-the-badge&logo=ubuntu&logoColor=E95420" alt="Ubuntu" />
+      <img src="https://img.shields.io/badge/Bash-161B22?style=for-the-badge&logo=gnubash&logoColor=4EAA25" alt="Bash" />
+      <img src="https://img.shields.io/badge/Nginx-161B22?style=for-the-badge&logo=nginx&logoColor=009639" alt="Nginx" />
+      <img src="https://img.shields.io/badge/systemd-161B22?style=for-the-badge" alt="systemd" />
+      <img src="https://img.shields.io/badge/Crontab-161B22?style=for-the-badge" alt="Crontab" />
+      <img src="https://img.shields.io/badge/Logrotate-161B22?style=for-the-badge" alt="Logrotate" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right" nowrap><b>☁️ cloud</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Google_Cloud-161B22?style=for-the-badge&logo=googlecloud&logoColor=4285F4" alt="Google Cloud" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right" nowrap><b>💬 languages</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Kotlin-161B22?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
+      <img src="https://img.shields.io/badge/C%23-161B22?style=for-the-badge&logo=dotnet&logoColor=512BD4" alt="C#" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right" nowrap><b>🛠️ tools</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+      <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+      <img src="https://img.shields.io/badge/Postman-161B22?style=for-the-badge&logo=postman&logoColor=FF6C37" alt="Postman" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right" nowrap><b>📱 side quest</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Android-161B22?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android" />
+      <img src="https://img.shields.io/badge/Jetpack_Compose-161B22?style=for-the-badge&logo=jetpackcompose&logoColor=4285F4" alt="Jetpack Compose" />
+    </td>
+  </tr>
+</table>
 
 ---
 
