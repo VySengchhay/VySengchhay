@@ -17,7 +17,6 @@
 
 - 📱 Building native Android apps with **Jetpack Compose, MVVM, Clean Architecture and Hilt**
 - 🌐 Building REST APIs and web apps with **NestJS, Prisma, PostgreSQL and Nuxt**
-- 🔐 Interested in auth flows (JWT refresh rotation, OAuth2), payments (Bakong KHQR) and clean code
 - 🐳 Shipping with **Docker**, GitHub Actions and Google Cloud
 
 ---
