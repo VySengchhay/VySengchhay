@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=C147E9&center=true&vCenter=true&width=600&lines=hey+bestie+%F0%9F%91%8B+i'm+Vy;full-stack+web+dev+%F0%9F%8C%90%E2%9A%A1;typescript+is+my+love+language+%F0%9F%92%99;frontend+%2B+backend+%3D+main+character+energy+%E2%9C%A8;it+works+on+my+machine+(and+in+docker)+%F0%9F%90%B3" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=C147E9&center=true&vCenter=true&width=600&lines=hey+bestie+%F0%9F%91%8B+i'm+Sengchhay;full-stack+web+dev+%F0%9F%8C%90%E2%9A%A1;typescript+is+my+love+language+%F0%9F%92%99;frontend+%2B+backend+%3D+main+character+energy+%E2%9C%A8;it+works+on+my+machine+(and+in+docker)+%F0%9F%90%B3" alt="typing" />
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 ## 🫶 about me (no cap)
 
 ```ts
-const vySengchhay = {
+const sengchhay = {
   basedIn: "Phnom Penh, Cambodia 🇰🇭",
   mainCharacter: ["Full-stack web", "TypeScript", "NestJS", "Nuxt"],
   sideQuests: ["DevOps", "Android (retired main 📱)"],
