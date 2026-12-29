@@ -14,15 +14,6 @@
 
 ---
 
-## 🫶 about me (no cap)
-
-- 🌐 **full-stack era:** web apps end to end with Nuxt + Vue on the front and NestJS on the back
-- 🧠 **backend arc:** REST APIs with NestJS, Prisma, PostgreSQL & Redis
-- 🐧 **devops grindset:** Linux servers, Docker Compose, Nginx reverse proxies, Jenkins & GitHub Actions CI/CD
-- 📦 **artifacts & containers:** Nexus Repository for artifacts, Portainer for managing containers
-- 🛠️ **server babysitting:** systemd services, crontab jobs & logrotate so the logs don't eat the disk 💀
-- ☁️ **ship it szn:** deploying to Google Cloud VMs behind HTTPS load balancers
-
 <p align="center"><b>my workflow, but make it a pipeline 👇</b></p>
 
 <p align="center">
