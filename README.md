@@ -111,7 +111,6 @@
 | | project | the tea ☕ | built with |
 |:-:|:--|:--|:--|
 | 🛍️ | [**Clothing Shop System**](https://github.com/VySengchhay/clothing-shop-management-system) | online store + admin/POS, Google & Telegram login, Bakong KHQR payments, CI + deployed on Google Cloud | NestJS · Prisma · PostgreSQL · Redis · Nuxt 4 · Docker · GCP |
-| ⚙️ | [**DevOps Lab**](https://github.com/VySengchhay/devops) | hands-on labs: Docker Compose, Jenkins pipelines, Nexus repo & Nginx web server | Docker · Jenkins · Nexus · Nginx · Linux |
 | 🛒 | [**NestJS E-commerce**](https://github.com/VySengchhay/nestjs-ecommerce-2026) | e-commerce backend API | NestJS · TypeScript |
 | 📱 | [**Todo Full-Stack**](https://github.com/VySengchhay/todo-fullstack) | android app + API with JWT refresh rotation & OTP password reset | Jetpack Compose · Kotlin · PostgreSQL |
 
