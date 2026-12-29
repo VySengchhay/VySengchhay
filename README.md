@@ -16,18 +16,6 @@
 
 ## 🫶 about me (no cap)
 
-```ts
-const sengchhay = {
-  basedIn: "Phnom Penh, Cambodia 🇰🇭",
-  mainCharacter: ["Full-stack web", "DevOps"],
-  stack: ["TypeScript", "NestJS", "Nuxt", "PostgreSQL"],
-  shipsWith: ["Linux", "Docker", "Nginx", "Jenkins", "GitHub Actions", "Portainer"],
-  sideQuests: ["Android (retired main 📱)"],
-  currentVibe: "turning coffee ☕ into deployed web apps",
-  funFact: "my code compiles first try (sometimes) 💅",
-} as const;
-```
-
 - 🌐 **full-stack era:** web apps end to end with Nuxt + Vue on the front and NestJS on the back
 - 🧠 **backend arc:** REST APIs with NestJS, Prisma, PostgreSQL & Redis
 - 🐧 **devops grindset:** Linux servers, Docker Compose, Nginx reverse proxies, Jenkins & GitHub Actions CI/CD
