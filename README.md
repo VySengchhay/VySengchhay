@@ -70,18 +70,14 @@
     <td align="right" nowrap><b>🐳 containers & CI/CD</b></td>
     <td>
       <img src="https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
-      <img src="https://img.shields.io/badge/Docker_Compose-161B22?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker Compose" />
       <img src="https://img.shields.io/badge/Jenkins-161B22?style=for-the-badge&logo=jenkins&logoColor=D24939" alt="Jenkins" />
       <img src="https://img.shields.io/badge/GitHub_Actions-161B22?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
-      <img src="https://img.shields.io/badge/GHCR-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GHCR" />
     </td>
   </tr>
   <tr>
     <td align="right" nowrap><b>🐧 linux & servers</b></td>
     <td>
       <img src="https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
-      <img src="https://img.shields.io/badge/Ubuntu-161B22?style=for-the-badge&logo=ubuntu&logoColor=E95420" alt="Ubuntu" />
-      <img src="https://img.shields.io/badge/Bash-161B22?style=for-the-badge&logo=gnubash&logoColor=4EAA25" alt="Bash" />
       <img src="https://img.shields.io/badge/Nginx-161B22?style=for-the-badge&logo=nginx&logoColor=009639" alt="Nginx" />
     </td>
   </tr>
